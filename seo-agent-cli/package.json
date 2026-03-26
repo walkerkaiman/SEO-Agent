@@ -1,0 +1,22 @@
+{
+  "name": "seo-agent-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for generating, scheduling, and publishing SEO content clusters.",
+  "main": "src/index.js",
+  "bin": {
+    "seo-agent-cli": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "init-project": "node src/index.js init"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "clipboardy": "^5.3.1",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "open": "^11.0.0"
+  }
+}

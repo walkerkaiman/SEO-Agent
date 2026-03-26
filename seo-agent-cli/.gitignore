@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+content/*.md
+published/*.html
+prompts/*.txt
+data/topics.json
+data/schedule.json
+data/state.json
+KNOWLEDGE_BASE.md
